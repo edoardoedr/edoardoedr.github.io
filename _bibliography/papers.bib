@@ -1,115 +1,216 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
+% Derived from ../CV/Data/publications.bib (the source of truth).
+% Extra fields used by al-folio: abbr, selected, html, pdf, arxiv, code, award.
 
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+@inproceedings{galassi2026ai,
+  abbr        = {ACM BCB},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {AI-Assisted Pre-Reporting for Head CT Case Prioritization in High-Throughput Healthcare Scenarios},
+  author      = {Galassi, Stefania and Durante, Davide and Filice, Francesca and Bartucci, Simone and De Rose, Edoardo and Zupi, Maria Pia and Angiulli, Fabrizio and Calimeri, Francesco and Fassetti, Fabio},
+  booktitle   = {Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics (BCB 2026)},
+  pages       = {123:1--123:2},
+  year        = {2026},
+  publisher   = {ACM},
+  doi         = {10.1145/3807503.3816796},
+  html        = {https://doi.org/10.1145/3807503.3816796}
 }
 
-@book{einstein1956investigations,
+@inproceedings{bartucci2026bias,
+  abbr        = {Ital-IA},
   bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+  title       = {Bias-Aware Knowledge Distillation for ECG Foundation Models via SHAP-Guided Feature Selection},
+  author      = {Bartucci, Simone and De Rose, Edoardo and Filice, Francesca and Rivas Reyes, Kevin and Tocci, Matteo and Perri, Simona and Calimeri, Francesco},
+  booktitle   = {Ital-IA 2026, Workshop ``AI per la Medicina e la Salute''},
+  year        = {2026},
+  note        = {To appear}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
+@inproceedings{filice2026duet,
+  abbr        = {HC@AIxIA},
   bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
+  selected    = {true},
+  title       = {DUET: Dual-Objective Knowledge Distillation for Task-Aware ECG Representation Learning},
+  author      = {Filice, Francesca and De Rose, Edoardo and Bartucci, Simone and Calimeri, Francesco and Perri, Simona},
+  booktitle   = {5th International AIxIA Workshop on Artificial Intelligence for Healthcare (HC@AIxIA 2026)},
+  address     = {Perugia, Italy},
+  year        = {2026},
+  note        = {To appear},
+  award       = {Best Student Paper Award (ex aequo) at HC@AIxIA 2026.},
+  award_name  = {Best Student Paper}
+}
+
+@article{cirella2026interpretable,
+  abbr        = {J. Hepatol.},
+  bibtex_show = {true},
+  title       = {THU-020 An interpretable artificial intelligence framework for cardiovascular risk prediction in metabolic dysfunction-associated steatotic liver disease: LiverCARD},
+  author      = {Cirella, Antonio and Bruno, Pierangela and Caputo, Valerio and Quarta, Alessandro and De Rose, Edoardo and d'Arpino, Valeria and Santini, Silvano Junior and Greco, Gianluigi and Scevola, Germano and Vinci, Marco and Palumbo, Pierpaolo and Di Cesare, Ernesto and Guzzo, Antonella and Calimeri, Francesco and Balsano, Clara},
+  journal     = {Journal of Hepatology},
+  volume      = {84},
+  pages       = {S767--S768},
+  year        = {2026},
+  publisher   = {Elsevier},
+  note        = {Conference abstract}
+}
+
+@article{cirella2026livercard,
+  abbr        = {Dig. Liver Dis.},
+  bibtex_show = {true},
+  title       = {LiverCARD: Opportunistic Cardiovascular Risk assessment in MASLD using a multimodal AI pipeline},
+  author      = {Cirella, Antonio and Bruno, Pierangela and Quarta, Alessandro and De Rose, Edoardo and Caputo, Valerio and Santini, Silvano Junior and Greco, Gianluigi and Palumbo, Pierpaolo and Scevola, Germano and Vinci, Marco and Calimeri, Francesco and Di Cesare, Ernesto and Guzzo, Antonella and Balsano, Clara},
+  journal     = {Digestive and Liver Disease},
+  volume      = {58},
+  pages       = {S81--S82},
+  year        = {2026},
+  publisher   = {Elsevier},
+  note        = {Conference abstract}
+}
+
+@misc{filice2026looking,
+  abbr        = {arXiv},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Looking Beyond Accuracy: A Holistic Benchmark of ECG Foundation Models},
+  author      = {Filice, Francesca and De Rose, Edoardo and Bartucci, Simone and Calimeri, Francesco and Perri, Simona},
+  year        = {2026},
+  eprint      = {2601.21830},
+  archivePrefix = {arXiv},
+  arxiv       = {2601.21830},
+  doi         = {10.48550/arXiv.2601.21830}
+}
+
+@inproceedings{bartucci2025designing,
+  abbr        = {HC@AIxIA},
+  bibtex_show = {true},
+  title       = {Designing a Multimodal Dataset for AI-Based Prognosis in STEMI},
+  author      = {Bartucci, Simone and De Rose, Edoardo and Quarta, Alessandro and Quarta, Rossella and Camarda, Alessia Donata and Polimeni, Alberto and Calimeri, Francesco},
+  booktitle   = {Artificial Intelligence for Healthcare, and Hybrid Models for Coupling Deductive and Inductive Reasoning (HC@AIxIA+HYDRA 2025)},
+  series      = {Communications in Computer and Information Science},
+  volume      = {2830},
+  pages       = {93--98},
+  year        = {2025},
+  publisher   = {Springer},
+  doi         = {10.1007/978-3-032-16708-8_7},
+  html        = {https://doi.org/10.1007/978-3-032-16708-8_7}
+}
+
+@inproceedings{bartucci2025hidden,
+  abbr        = {HC@AIxIA},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Hidden Rhythms: an Embedding Framework for Downstream Tasks Validated on ECG Data},
+  author      = {Bartucci, Simone and De Rose, Edoardo and Filice, Francesca and Calimeri, Francesco and Perri, Simona},
+  booktitle   = {Artificial Intelligence for Healthcare, and Hybrid Models for Coupling Deductive and Inductive Reasoning (HC@AIxIA+HYDRA 2025)},
+  series      = {Communications in Computer and Information Science},
+  volume      = {2830},
+  pages       = {218--230},
+  year        = {2025},
+  publisher   = {Springer},
+  doi         = {10.1007/978-3-032-16708-8_18},
+  html        = {https://doi.org/10.1007/978-3-032-16708-8_18}
+}
+
+@article{de2025multi,
+  abbr        = {IJCARS},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {A multi-model deep learning approach for the identification of coronary artery calcifications within 2D coronary angiography images},
+  author      = {De Rose, Edoardo and Raggio, Ciro Benito and Rasheed, Ahmad Riccardo and Bruno, Pierangela and Zaffino, Paolo and De Rosa, Salvatore and Calimeri, Francesco and Spadea, Maria Francesca},
+  journal     = {International Journal of Computer Assisted Radiology and Surgery},
+  volume      = {20},
   number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+  pages       = {1273--1281},
+  year        = {2025},
+  publisher   = {Springer},
+  doi         = {10.1007/s11548-025-03382-5},
+  html        = {https://doi.org/10.1007/s11548-025-03382-5}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
-}
-
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
-}
-
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
+@inproceedings{de2024features,
+  abbr        = {CEUR-WS},
   bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
+  title       = {Features selection through autoencoder filtering and DeepShap: an iterative algorithm},
+  author      = {De Rose, Edoardo and Adornetto, Carlo and Calimeri, Francesco and Greco, Gianluigi},
+  booktitle   = {CEUR Workshop Proceedings},
+  volume      = {3880},
+  year        = {2024},
+  publisher   = {CEUR-WS.org},
+  url         = {https://ceur-ws.org/Vol-3880/paper6.pdf},
+  pdf         = {https://ceur-ws.org/Vol-3880/paper6.pdf},
+  code        = {https://github.com/edoardoedr/Feature_selection}
 }
 
-@book{przibram1967letters,
+@inproceedings{adornetto2024ai,
+  abbr        = {CEUR-WS},
   bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+  title       = {AI-Driven Innovations in Healthcare: Bridging Imaging and Genomics for Advanced Disease Insights},
+  author      = {Adornetto, Carlo and Bruno, Pierangela and Calimeri, Francesco and De Rose, Edoardo and Greco, Gianluigi and Quarta, Alessandro and others},
+  booktitle   = {CEUR Workshop Proceedings},
+  volume      = {3762},
+  pages       = {540--545},
+  year        = {2024},
+  publisher   = {CEUR-WS.org},
+  url         = {https://ceur-ws.org/Vol-3762/567.pdf},
+  pdf         = {https://ceur-ws.org/Vol-3762/567.pdf}
+}
+
+@misc{bruno2024mu,
+  abbr        = {arXiv},
+  bibtex_show = {true},
+  title       = {μ-Net: A Deep Learning-Based Architecture for μ-CT Segmentation},
+  author      = {Bruno, Pierangela and De Rose, Edoardo and Adornetto, Carlo and Calimeri, Francesco and Donato, Sandro and Agostino, Raffaele Giuseppe and Amelio, Daniela and Barberi, Riccardo and Cerra, Maria Carmela and Crocco, Maria Caterina and others},
+  year        = {2024},
+  eprint      = {2406.16724},
+  archivePrefix = {arXiv},
+  arxiv       = {2406.16724},
+  doi         = {10.48550/arXiv.2406.16724},
+  code        = {https://github.com/edoardoedr/mu-net}
+}
+
+@article{de2023effects,
+  abbr        = {Colloids Surf. A},
+  bibtex_show = {true},
+  title       = {Effects of activation temperature and time on porosity features of activated carbons derived from lemon peel and preliminary hydrogen adsorption tests},
+  author      = {De Rose, Edoardo and Bartucci, Simone and Bonaventura, Carlo Poselle and Conte, Giuseppe and Agostino, Raffaele Giuseppe and Policicchio, Alfonso},
+  journal     = {Colloids and Surfaces A: Physicochemical and Engineering Aspects},
+  volume      = {672},
+  pages       = {131727},
+  year        = {2023},
+  publisher   = {Elsevier},
+  doi         = {10.1016/j.colsurfa.2023.131727},
+  html        = {https://doi.org/10.1016/j.colsurfa.2023.131727}
+}
+
+@inproceedings{adornetto2023artificial,
+  abbr        = {CEUR-WS},
+  bibtex_show = {true},
+  title       = {Artificial Intelligence in Medicine: From Imaging to Omics},
+  author      = {Adornetto, Carlo and Bruno, Pierangela and Calimeri, Francesco and De Rose, Edoardo and Greco, Gianluigi and others},
+  booktitle   = {CEUR Workshop Proceedings},
+  volume      = {3486},
+  pages       = {140--145},
+  year        = {2023},
+  publisher   = {CEUR-WS.org},
+  url         = {https://ceur-ws.org/Vol-3486/140.pdf},
+  pdf         = {https://ceur-ws.org/Vol-3486/140.pdf}
+}
+
+@inproceedings{de2022continual,
+  abbr        = {AIxIA},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Continual learning: an approach via feature maps extrapolation},
+  author      = {De Rose, Edoardo},
+  booktitle   = {Doctoral Consortium of the 22nd International Conference of the Italian Association for Artificial Intelligence (DC@AIxIA 2023)},
+  series      = {CEUR Workshop Proceedings},
+  volume      = {3670},
+  year        = {2023},
+  publisher   = {CEUR-WS.org},
+  url         = {https://ceur-ws.org/Vol-3670/paper99.pdf},
+  pdf         = {https://ceur-ws.org/Vol-3670/paper99.pdf},
+  code        = {https://github.com/edoardoedr/OrthoSeg-CL},
+  award       = {Best Doctoral Consortium Paper at DC@AIxIA 2023.},
+  award_name  = {Best Paper}
 }

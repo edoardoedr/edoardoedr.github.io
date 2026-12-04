@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research software and papers, grouped by research interest.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [lung surgery with XR, knowledge distillation, robotics and world models, medical image analysis, foundation models, diffusion models, AI agents]
 horizontal: false
 ---
 

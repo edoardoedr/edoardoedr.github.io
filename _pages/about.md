@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Postdoctoral Researcher · <a href='https://www.ibt.kit.edu/'>Institute of Biomedical Engineering (IBT)</a>, <a href='https://www.kit.edu/'>Karlsruhe Institute of Technology</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Institute of Biomedical Engineering (IBT)</p>
+    <p>Karlsruhe Institute of Technology</p>
+    <p>Karlsruhe, Germany</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +22,21 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a postdoctoral researcher at the [Institute of Biomedical Engineering (IBT)](https://www.ibt.kit.edu/) of the Karlsruhe Institute of Technology (KIT), Germany, supported by the KIT International Excellence Award and a Schroff Foundation Fellowship.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My current project is about **image-guided surgery with Extended Reality (XR)**: advancing the surgical navigation of the lung through real-time visualization and interaction. I build the pieces that sit between the CT scan and the surgeon: segmentation of pulmonary vessels and airways, their [anatomical labelling](/projects/vescan/), and [biomechanical models of lung collapse](/projects/lung-collapse/) during thoracoscopic surgery, all available as [3D Slicer](https://www.slicer.org) extensions.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I received my PhD in Mathematics and Computer Science from the [University of Calabria](https://www.unical.it) (2026), with a thesis on effective applications of AI in biomedicine, supervised by Prof. Francesco Calimeri and Dr. Pierangela Bruno. Before that I studied Physics (M.Sc. 110/110 cum laude), where I specialised in computed tomography and deep learning for biomedical images.
+
+My research interests, with code and papers grouped on the [projects](/projects/) page:
+
+- **Image-guided lung surgery**: surgical planning, simulation and navigation with extended reality (XR)
+- **Knowledge distillation and lightweight models** for deployment on commodity hardware
+- **Medical robotics and world models** (JEPA) for autonomous robotic bronchoscopy
+- **Medical image analysis**: CT, angiography, micro-CT
+- **Foundation models and self-supervised learning** for medical imaging and physiological signals (ECG)
+- **Diffusion models** for synthetic medical image generation and denoising (lymphoma MRI, breast CT)
+- **AI agents and multimodal LLMs**, in clinical workflows and beyond

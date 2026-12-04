@@ -1,14 +1,17 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - edoardoedr
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - edoardoedr/VeScan-field
+  - edoardoedr/SlicerVeScan
+  - edoardoedr/lung_collapse
+  - edoardoedr/SlicerEurelapsLung
+  - edoardoedr/synchrotomo
+  - edoardoedr/haversack
+  - edoardoedr/Feature_selection
+  - edoardoedr/cluster_embeddings_analysis
+  - edoardoedr/OrthoSeg-CL
+  - edoardoedr/mu-net
+  - DeRose-tools/flights-mcp
